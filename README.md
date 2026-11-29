@@ -66,3 +66,4 @@
 | 64 | [Check if All A's Appears Before All B's](./LeetCode/Easy/Check%20if%20All%20A's%20Appears%20Before%20All%20B's) | [LeetCode](https://leetcode.com/problems/check-if-all-as-appears-before-all-bs/) | Easy | 22 Nov 2026 | 10:32 pm |
 | 65 | [Maximum Subarray With Equal Products](./LeetCode/Easy/Maximum%20Subarray%20With%20Equal%20Products) | [LeetCode](https://leetcode.com/problems/maximum-subarray-with-equal-products/) | Easy | 24 Nov 2026 | 11:28 pm |
 | 66 | [Stone Removal Game](./LeetCode/Easy/Stone%20Removal%20Game) | [LeetCode](https://leetcode.com/problems/stone-removal-game/) | Easy | 26 Nov 2026 | 11:55 pm |
+| 67 | [Process Restricted Friend Requests](./LeetCode/Hard/Process%20Restricted%20Friend%20Requests) | [LeetCode](https://leetcode.com/problems/process-restricted-friend-requests/) | Hard | 29 Nov 2026 | 09:01 pm |
