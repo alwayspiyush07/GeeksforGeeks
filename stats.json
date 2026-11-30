@@ -1,12 +1,12 @@
 {
-  "totalSolved": 68,
+  "totalSolved": 69,
   "currentStreak": 1,
   "maxStreak": 18,
-  "lastSyncDate": "2026-11-29",
+  "lastSyncDate": "2026-12-01",
   "todayCount": 1,
   "difficultyCounts": {
     "easy": 26,
-    "medium": 31,
+    "medium": 32,
     "hard": 11,
     "basic": 0
   },
@@ -78,7 +78,8 @@
     "LeetCode_Check_if_All_A's_Appears_Before_All_B's": true,
     "LeetCode_Maximum_Subarray_With_Equal_Products": true,
     "LeetCode_Stone_Removal_Game": true,
-    "LeetCode_Process_Restricted_Friend_Requests": true
+    "LeetCode_Process_Restricted_Friend_Requests": true,
+    "LeetCode_Apply_Discount_Every_n_Orders": true
   },
   "activityHistory": {
     "2026-08-15": 1,
@@ -136,9 +137,10 @@
     "2026-11-22": 1,
     "2026-11-24": 1,
     "2026-11-26": 1,
-    "2026-11-29": 1
+    "2026-11-29": 1,
+    "2026-12-01": 1
   },
   "todayProblems": [
-    "Process Restricted Friend Requests"
+    "Apply Discount Every n Orders"
   ]
 }
